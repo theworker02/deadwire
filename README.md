@@ -33,7 +33,7 @@
   <img src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="strict TypeScript">
   <img src="https://img.shields.io/badge/Upstash-Workflow%20%2B%20QStash-00E9A3?style=flat-square&logo=upstash&logoColor=white" alt="Upstash Workflow and QStash">
   <img src="https://img.shields.io/badge/recovery-approval--gated-FFB36B?style=flat-square" alt="approval-gated recovery">
-  <img src="https://img.shields.io/badge/license-proprietary-8B5CF6?style=flat-square" alt="proprietary license">
+  <img src="https://img.shields.io/badge/license-MIT-8B5CF6?style=flat-square" alt="MIT license">
 </p>
 
 <p align="center">
@@ -549,7 +549,7 @@ Deadwire/
 ├── docs/                       # acquisition, demo, integration, and Pages materials
 ├── RELEASE_NOTES.md
 ├── CHANGELOG.md
-└── LICENSE                     # proprietary evaluation license
+└── LICENSE                     # MIT license
 ```
 
 ## Release materials
@@ -563,9 +563,9 @@ Deadwire/
 - [GitHub Pages guide](docs/GITHUB_PAGES.md)
 - [Static demo → product conversion](docs/FRONTEND_BACKEND_CONVERSION.md)
 - [Acquisition handoff](docs/ACQUISITION_HANDOFF.md)
-- [Acquisition and restricted-use notice](ACQUISITION.md)
+- [Acquisition notice](ACQUISITION.md)
 - [Workspace map](WORKSPACE.md)
-- [Proprietary license](LICENSE)
+- [MIT license](LICENSE)
 - [1.9.1 source release archive](artifacts/Deadwire-1.9.1.zip)
 - [Verification report](VERIFICATION.md)
 - [Benchmark report](BENCHMARKS.md)
